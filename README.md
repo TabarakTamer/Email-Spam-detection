@@ -39,7 +39,3 @@ Technologies Used
 - Seaborn
 - Scikit-learn
 - Google Colab
-
-Project Team
-
-[Add team members]
